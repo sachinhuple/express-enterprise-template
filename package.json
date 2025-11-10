@@ -1,0 +1,37 @@
+{
+  "name": "express-enterprise-template",
+  "version": "0.1.0",
+  "description": "Enterprise-ready Express.js template with OpenAPI docs, JSDoc, linting, testing & CI",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon --watch src -e js --exec node src/app.js",
+    "docs:gen": "node scripts/generate-openapi.js",
+    "docs:serve": "node src/app.js",
+    "jsdoc": "npx jsdoc -c jsdoc.json",
+    "lint": "eslint \"src/**\" \"tests/**\"",
+    "test": "jest --runInBand",
+    "format": "prettier --write \"src/**\" \"tests/**\"",
+    "build": "echo \"No build step; package as needed\""
+  },
+  "author": "Your Name <you@example.com>",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^4.6.3",
+    "uuid": "^9.0.0",
+    "pino": "^8.15.0",
+    "pino-http": "^8.6.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "jsdoc": "^4.0.2",
+    "eslint": "^8.46.0",
+    "prettier": "^2.8.8",
+    "jest": "^29.7.0",
+    "supertest": "^6.4.4",
+    "@stoplight/spectral-cli": "^6.1.0"
+  }
+}
